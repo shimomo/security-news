@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:17:26.123Z",
+  "updatedAt": "2026-11-30T13:41:43.457Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,12 +10,20 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"閉域環境でも実現できる Agentic SOCとは？ ～人手不足・アラート過多を軽減する、次世代SOC運用～","url":"https://cybersecurity-jp.com/event/119060","source":"cybersecurity-jp","category":"other","publishedAt":"2026-11-30T10:52:29.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"NVIDIA、「Jetson Linux」「IGX OS」の複数脆弱性に対処","url":"https://www.security-next.com/193520","source":"security-next","category":"vuln","publishedAt":"2026-11-30T08:16:00.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"「RealVNC」に深刻なRCE脆弱性 - アップデートで修正","url":"https://www.security-next.com/193514","source":"security-next","category":"vuln","publishedAt":"2026-11-30T04:21:20.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か　米大ら調査","url":"https://www.itmedia.co.jp/news/article/2611/30/2000003482/","source":"itmedia","category":"other","publishedAt":"2026-11-30T03:00:00.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"XMLパーサ「libexpat」に脆弱性 - サービス拒否のおそれ","url":"https://www.security-next.com/193508","source":"security-next","category":"vuln","publishedAt":"2026-11-30T02:58:16.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"日本ファクトチェックセンターの党首討論検証記事の誤りについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/11/30/113306","source":"piyolog","category":"other","publishedAt":"2026-11-30T02:33:06.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
+    {"title":"「Drupal」や「GeoServer」の脆弱性悪用に注意喚起 - 米当局","url":"https://www.security-next.com/193502","source":"security-next","category":"vuln","publishedAt":"2026-11-30T00:20:51.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
     {"title":"NHK文化センターのサイトが不正アクセス被害 約121万人分の個人情報が漏えいか","url":"https://cybersecurity-jp.com/news/119120","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-11-30T00:14:23.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"横浜国立大の調査で未知の欠陥を狙うゼロデイ攻撃が前年同期の約2.5倍に増加","url":"https://cybersecurity-jp.com/news/119121","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-11-29T23:58:17.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"創刊 28 周年記念キャンペーンのおしらせ（8）中島明日香氏サイン本プレゼント","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56935.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-11-29T23:10:13.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"創刊 28 周年記念キャンペーンのおしらせ（7）海外カンファレンスのリュック「返却」について","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56934.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-11-29T23:10:11.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"創刊 28 周年記念キャンペーンのおしらせ（6）特典「編集長とアフタヌーンティー」とは？","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56933.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-11-29T23:10:06.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"創刊 28 周年記念キャンペーンのおしらせ（5）ScanNetSecurity「温泉旅館タオル」完成","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56932.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-11-29T23:10:03.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
+    {"title":"先週注目された記事（2026年11月22日〜2026年11月28日）","url":"https://www.security-next.com/193497","source":"security-next","category":"other","publishedAt":"2026-11-29T23:05:53.000Z","firstSeenAt":"2026-11-30T13:41:43.457Z"},
     {"title":"希望店舗を取りまとめ連名報告で対応可能であることを個人情報保護委員会に確認 ～ GoQSystem に不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56931.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-11-29T23:05:17.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"京王電鉄にランサムウェア攻撃、マイナンバーやクレジットカード情報を含む個人情報が漏えいした可能性","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56930.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-11-29T23:05:14.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
     {"title":"JAXAの地球観測データ公開系情報システムに不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/11/30/56929.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-11-29T23:05:12.000Z","firstSeenAt":"2026-11-30T00:17:26.123Z"},
