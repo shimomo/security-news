@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:18:15.203Z",
+  "updatedAt": "2026-12-04T14:51:33.661Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,25 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"JR東日本グループのビューカード会員サイトで個人情報流出","url":"https://www.security-next.com/193707","source":"security-next","category":"incident","publishedAt":"2026-12-04T13:32:22.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"工場見学予約システムで予約者情報流出の可能性 - 三菱自動車","url":"https://www.security-next.com/193636","source":"security-next","category":"incident","publishedAt":"2026-12-04T13:20:54.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ","url":"https://www.security-next.com/193768","source":"security-next","category":"incident","publishedAt":"2026-12-04T12:36:10.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"顧客データ基盤「Apache Unomi」に複数の脆弱性","url":"https://www.security-next.com/193782","source":"security-next","category":"vuln","publishedAt":"2026-12-04T12:05:17.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外","url":"https://www.itmedia.co.jp/news/article/2612/04/2000003745/","source":"itmedia","category":"incident","publishedAt":"2026-12-04T11:17:16.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"楽天証券、漏えいの原因を公表──「ステージング環境」で設定漏れ　本番データの例外手続きも取らず","url":"https://www.itmedia.co.jp/news/article/2612/04/2000003740/","source":"itmedia","category":"incident","publishedAt":"2026-12-04T09:19:48.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"App Storeで見つかったスパイウェアUltraMobについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/04/172241","source":"piyolog","category":"other","publishedAt":"2026-12-04T08:22:41.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"ビジネスエンジニアリングが会計クラウド等のランサム被害を公表 顧客4社で利用不能","url":"https://cybersecurity-jp.com/news/119364","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T07:46:46.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"大創産業のダイソー店舗別注システムに不正アクセス 26万6,080件の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/119363","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T07:43:18.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"マクニカ集計で2026年の個人情報漏えいの可能性がのべ5億8000万件超に","url":"https://cybersecurity-jp.com/news/119365","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T07:39:18.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"TP-Link製Deco BE68にOSコマンドインジェクションの脆弱性をJVNが公表","url":"https://cybersecurity-jp.com/news/119366","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-04T07:34:02.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"北國銀行の来店予約システムに不正アクセス、延べ1万368人分の情報が漏えい","url":"https://cybersecurity-jp.com/news/119367","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T07:32:31.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい","url":"https://www.itmedia.co.jp/news/article/2612/04/2000003730/","source":"itmedia","category":"incident","publishedAt":"2026-12-04T06:59:52.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"アクルのデータ分析システムに不正アクセス FDAやAOKIの顧客情報も漏えいのおそれ","url":"https://cybersecurity-jp.com/news/119321","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T06:04:43.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"ミズノの施設管理システムに不正アクセス、80施設で最大約5万5,000件が漏えいの恐れ","url":"https://cybersecurity-jp.com/news/119322","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T06:01:51.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"小林製薬の終了した通販事業の顧客情報6万件がKARTEから漏えい","url":"https://cybersecurity-jp.com/news/119323","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T05:59:32.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"フィッシング対策を口実に「不正アプリ」を導入させる攻撃","url":"https://www.security-next.com/193776","source":"security-next","category":"other","publishedAt":"2026-12-04T05:58:22.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"IPAとJPCERT/CCがOpenSSLの脆弱性情報をJVNで公表した","url":"https://cybersecurity-jp.com/news/119324","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-04T05:11:31.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
+    {"title":"厚生労働省の委託事業サイトが不正アクセスを受け、6,508名分の個人情報が漏えいしたおそれ","url":"https://cybersecurity-jp.com/news/119320","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-04T05:09:42.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
     {"title":"IBM「AIX」「PowerVM VIOS」に脆弱性 - 「クリティカル」2件","url":"https://www.security-next.com/193754","source":"security-next","category":"vuln","publishedAt":"2026-12-04T01:30:42.000Z","firstSeenAt":"2026-12-04T04:18:15.203Z"},
     {"title":"Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け","url":"https://www.itmedia.co.jp/news/article/2612/04/2000003711/","source":"itmedia","category":"other","publishedAt":"2026-12-04T00:34:36.000Z","firstSeenAt":"2026-12-04T04:18:15.203Z"},
     {"title":"AIの進化が既存暗号技術の安全性に影響 - 米政府が共同声明","url":"https://www.security-next.com/193751","source":"security-next","category":"other","publishedAt":"2026-12-04T00:20:34.000Z","firstSeenAt":"2026-12-04T04:18:15.203Z"},
