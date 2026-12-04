@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T14:51:33.661Z",
+  "updatedAt": "2026-12-04T22:30:27.563Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,8 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/05/032943","source":"piyolog","category":"other","publishedAt":"2026-12-04T18:29:43.000Z","firstSeenAt":"2026-12-04T22:30:27.563Z"},
+    {"title":"フォーム入力された顧客の個人情報が流出 - 共立美容外科","url":"https://www.security-next.com/193449","source":"security-next","category":"incident","publishedAt":"2026-12-04T14:54:53.000Z","firstSeenAt":"2026-12-04T22:30:27.563Z"},
     {"title":"JR東日本グループのビューカード会員サイトで個人情報流出","url":"https://www.security-next.com/193707","source":"security-next","category":"incident","publishedAt":"2026-12-04T13:32:22.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
     {"title":"工場見学予約システムで予約者情報流出の可能性 - 三菱自動車","url":"https://www.security-next.com/193636","source":"security-next","category":"incident","publishedAt":"2026-12-04T13:20:54.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
     {"title":"施設運営管理システムに不正アクセス、個人情報が流出 - ミズノ","url":"https://www.security-next.com/193768","source":"security-next","category":"incident","publishedAt":"2026-12-04T12:36:10.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
