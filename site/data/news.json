@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:30:27.563Z",
+  "updatedAt": "2026-12-05T07:47:28.679Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,16 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"バリューHRの健診予約システムで不正アクセス、保険証番号など12万8,926人分が漏えい","url":"https://cybersecurity-jp.com/news/119848","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:05.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認","url":"https://cybersecurity-jp.com/news/119849","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:05.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"アララメッセージへの不正アクセスはSQLインジェクションが起点でメール8203万件漏えい確定","url":"https://cybersecurity-jp.com/news/119850","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:04.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"熊本県主催イベント申込者48人分の個人情報漏えいの恐れ teketへの不正アクセスが原因","url":"https://cybersecurity-jp.com/news/119851","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:04.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"MM総研が漏えい動向調査を発表し10月末までの事案は661件で過去5年最多","url":"https://cybersecurity-jp.com/news/119857","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:04.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"オートバックスセブンのECサイトに不正アクセス、会員最大3万8,510件が漏えいの恐れ","url":"https://cybersecurity-jp.com/news/119847","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:51:22.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"ベアーズが不正アクセスで顧客と従業員18万3,886人分の個人情報漏えいを発表","url":"https://cybersecurity-jp.com/news/119412","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T00:25:50.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"LINEヤフーがYahoo!メールの件名や宛先を無断で外部送信し通信の秘密に抵触の恐れ","url":"https://cybersecurity-jp.com/news/119411","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-05T00:24:03.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"大阪ガスが不正アクセスを受けマイ大阪ガスなど家庭用と業務用9サービスを停止","url":"https://cybersecurity-jp.com/news/119410","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T00:22:03.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
+    {"title":"北陸電力がほくリンクへの不正アクセス疑いを発表、身に覚えのないポイント減少が9件","url":"https://cybersecurity-jp.com/news/119409","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T00:19:52.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
     {"title":"Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/05/032943","source":"piyolog","category":"other","publishedAt":"2026-12-04T18:29:43.000Z","firstSeenAt":"2026-12-04T22:30:27.563Z"},
     {"title":"フォーム入力された顧客の個人情報が流出 - 共立美容外科","url":"https://www.security-next.com/193449","source":"security-next","category":"incident","publishedAt":"2026-12-04T14:54:53.000Z","firstSeenAt":"2026-12-04T22:30:27.563Z"},
     {"title":"JR東日本グループのビューカード会員サイトで個人情報流出","url":"https://www.security-next.com/193707","source":"security-next","category":"incident","publishedAt":"2026-12-04T13:32:22.000Z","firstSeenAt":"2026-12-04T14:51:33.661Z"},
