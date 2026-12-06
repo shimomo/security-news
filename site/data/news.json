@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:47:28.679Z",
+  "updatedAt": "2026-12-06T07:34:42.814Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,14 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"外部送信規律とは？対象・義務とLINEヤフーの事例から学ぶ対策","url":"https://cybersecurity-jp.com/column/119871","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:32.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"Chrome P-256証明書の信頼停止とは？サイト運営者が今やること","url":"https://cybersecurity-jp.com/column/119869","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:24.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"LinuxカーネルのconntrackにIPv6経由でFW規則を回避される脆弱性","url":"https://cybersecurity-jp.com/news/119886","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-06T04:56:19.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"Azure API Management Classicで脆弱性悪用 秘密情報の再発行を","url":"https://cybersecurity-jp.com/news/119887","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-06T04:56:19.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"楽天証券の441万件漏えい 原因はSQLインジェクションとWAF設定漏れと判明","url":"https://cybersecurity-jp.com/news/119865","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T04:56:03.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"サイバーセキュリティクラウドの不正アクセス第二報 契約企業担当者の情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/119866","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T04:56:03.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"ZOZOは不正アクセスによる情報漏えいの第二報を公表、取引先3,324社と従業員の情報も対象に","url":"https://cybersecurity-jp.com/news/119867","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T04:56:02.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
+    {"title":"じゃんぱらが通販サイトへの不正アクセスを公表し最大16名の氏名が漏えいの可能性","url":"https://cybersecurity-jp.com/news/119868","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T04:56:02.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
     {"title":"バリューHRの健診予約システムで不正アクセス、保険証番号など12万8,926人分が漏えい","url":"https://cybersecurity-jp.com/news/119848","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:05.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
     {"title":"ミンカブのアセプラで不正アクセス、15万2,924会員の情報漏えいを確認","url":"https://cybersecurity-jp.com/news/119849","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:05.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
     {"title":"アララメッセージへの不正アクセスはSQLインジェクションが起点でメール8203万件漏えい確定","url":"https://cybersecurity-jp.com/news/119850","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-05T02:57:04.000Z","firstSeenAt":"2026-12-05T07:47:28.679Z"},
