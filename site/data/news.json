@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:34:42.814Z",
+  "updatedAt": "2026-12-06T17:53:36.473Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,7 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/06/182337","source":"piyolog","category":"other","publishedAt":"2026-12-06T09:23:37.000Z","firstSeenAt":"2026-12-06T17:53:36.473Z"},
     {"title":"外部送信規律とは？対象・義務とLINEヤフーの事例から学ぶ対策","url":"https://cybersecurity-jp.com/column/119871","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:32.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
     {"title":"Chrome P-256証明書の信頼停止とは？サイト運営者が今やること","url":"https://cybersecurity-jp.com/column/119869","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:24.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
     {"title":"LinuxカーネルのconntrackにIPv6経由でFW規則を回避される脆弱性","url":"https://cybersecurity-jp.com/news/119886","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-06T04:56:19.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
