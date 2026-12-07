@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:53:36.473Z",
+  "updatedAt": "2026-12-07T00:14:14.342Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,20 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"先週注目された記事（2026年11月29日〜2026年12月5日）","url":"https://www.security-next.com/193826","source":"security-next","category":"other","publishedAt":"2026-12-07T00:11:00.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局","url":"https://www.security-next.com/193818","source":"security-next","category":"vuln","publishedAt":"2026-12-07T00:08:00.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション","url":"https://cybersecurity-jp.com/news/119937","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T23:44:32.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"「ベンダー気質が抜けない」と言われた男の一蓮托生 ～ JSOL 板宮吉宏の CSIRT 構築と運用支援","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56985.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-06T23:15:03.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"Cloudbase、ポジショントークなしで大手企業とホンネ討論 2026年総括＆2027年「先手」セミナー 12/14開催","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56984.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-06T23:10:03.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"ファイアウォールに第三者が作成したとみられる不審な設定 ～ MJS M&Aパートナーズに不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:05:13.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"IIJ「ISP向けMailSaaSソリューション」に不正アクセス、最大13事業者のメールアドレス・パスワードが漏えいした可能性","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:05:11.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"ビューカード会員サイト「VIEW’s NET」に不正アクセス、4,838件の個人情報が漏えい","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:05:09.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"チャットでの問い合わせ受付を停止 ～ ヤマトホールディングスで利用するチャットサービスに不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:05:05.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"ゴルフダイジェスト・オンラインにリスト型攻撃、1,001件のアカウント情報閲覧","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56979.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:05:02.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"CODE BLUE 2026閉幕、37の国と地域から1,000名超来場 ～ 次回2027/11/30(火)～12/1(水) TAKANAWA GATEWAY","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56978.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-06T23:00:11.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"ネットワークとSOCを連携、セキュアヴェイルとアライドテレシスが基本合意","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56977.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-06T23:00:07.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"12/10・11開催「SamuraiDX 2026 冬」にHENNGEの石川祐樹氏が登壇 ～ DXを止めない不正アクセス対策とID管理を","url":"https://scan.netsecurity.ne.jp/article/2026/12/07/56976.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-06T23:00:02.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
+    {"title":"GoogleとMozilla、WebブラウザのPQC対応を加速　　Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に","url":"https://www.itmedia.co.jp/news/article/2612/07/2000003755/","source":"itmedia","category":"other","publishedAt":"2026-12-06T22:56:22.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
     {"title":"AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/06/182337","source":"piyolog","category":"other","publishedAt":"2026-12-06T09:23:37.000Z","firstSeenAt":"2026-12-06T17:53:36.473Z"},
     {"title":"外部送信規律とは？対象・義務とLINEヤフーの事例から学ぶ対策","url":"https://cybersecurity-jp.com/column/119871","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:32.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
     {"title":"Chrome P-256証明書の信頼停止とは？サイト運営者が今やること","url":"https://cybersecurity-jp.com/column/119869","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-06T05:16:24.000Z","firstSeenAt":"2026-12-06T07:34:42.814Z"},
