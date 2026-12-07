@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:14:14.342Z",
+  "updatedAt": "2026-12-07T08:21:41.088Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,18 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"日本ガスグループ委託先経由でエネちょポイント3,887アカウントの情報が漏えい","url":"https://cybersecurity-jp.com/news/120018","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T08:15:27.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"GDOの会員情報変更画面で脆弱性を突かれ1,025件が不正閲覧の可能性","url":"https://cybersecurity-jp.com/news/120020","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-07T08:14:10.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"産総研の情報システムに不正アクセスがあり役職員や所外関係者の個人情報が漏えいした可能性","url":"https://cybersecurity-jp.com/news/120019","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T08:12:54.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"エムスリーが運営するPoint Clubで委託先経由の6万1,650名分の情報漏えい","url":"https://cybersecurity-jp.com/news/120017","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T08:11:23.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"Exchange ServerのOWAにゼロデイ脆弱性 悪用確認済みで修正版は準備中","url":"https://cybersecurity-jp.com/news/120100","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-07T07:35:44.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"Acronis Backupプラグインに脆弱性、cPanel向けで悪用されKEV追加","url":"https://cybersecurity-jp.com/news/120102","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-07T07:31:35.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"アクティバリューズのtalkappiへの不正アクセスでゴルフ場3施設に個人情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/120105","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T07:26:57.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"「Exchange Server」にゼロデイ脆弱性 - 修正プログラムを準備","url":"https://www.security-next.com/193839","source":"security-next","category":"vuln","publishedAt":"2026-12-07T03:19:32.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"AIエージェントによるサイバー攻撃とは？Perplexityの事例と対策","url":"https://cybersecurity-jp.com/column/119919","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T02:54:43.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"松井証券、楽天証券からの月間国内株移管額が6倍近くに　8割弱が漏えい発表以降に集中","url":"https://www.itmedia.co.jp/news/article/2612/07/2000003763/","source":"itmedia","category":"incident","publishedAt":"2026-12-07T02:05:05.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"SaaS・委託先経由の情報漏えいとは？相次ぐ事例と企業の対策","url":"https://cybersecurity-jp.com/column/119917","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-07T01:56:05.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
+    {"title":"SSO基盤「Shibboleth SP」に深刻な脆弱性 - 修正版を提供","url":"https://www.security-next.com/193829","source":"security-next","category":"vuln","publishedAt":"2026-12-07T01:50:00.000Z","firstSeenAt":"2026-12-07T08:21:41.088Z"},
     {"title":"先週注目された記事（2026年11月29日〜2026年12月5日）","url":"https://www.security-next.com/193826","source":"security-next","category":"other","publishedAt":"2026-12-07T00:11:00.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
     {"title":"「Azure API Management」「PingIDM」の脆弱性悪用に注意 - 米当局","url":"https://www.security-next.com/193818","source":"security-next","category":"vuln","publishedAt":"2026-12-07T00:08:00.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
     {"title":"109シネマズへの不正アクセスで会員情報約170万件漏えいの可能性 東急レクリエーション","url":"https://cybersecurity-jp.com/news/119937","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-06T23:44:32.000Z","firstSeenAt":"2026-12-07T00:14:14.342Z"},
