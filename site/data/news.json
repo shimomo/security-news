@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:15:23.428Z",
+  "updatedAt": "2026-12-12T02:33:56.673Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,12 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"Amadeus のシステム障害による多数の国内線欠航についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/12/012155","source":"piyolog","category":"other","publishedAt":"2026-12-11T16:21:55.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
+    {"title":"「BIG-IP APM」に深刻な脆弱性 - すでに悪用を確認","url":"https://www.security-next.com/194087","source":"security-next","category":"vuln","publishedAt":"2026-12-11T14:53:38.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
+    {"title":"信用情報センターで個人情報流出の可能性 - 全銀協","url":"https://www.security-next.com/194095","source":"security-next","category":"incident","publishedAt":"2026-12-11T13:18:19.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
+    {"title":"“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？　初報から3週間後の初会見で語ったこと","url":"https://www.itmedia.co.jp/news/article/2612/11/2000003977/","source":"itmedia","category":"other","publishedAt":"2026-12-11T12:33:24.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
+    {"title":"業務システムで情報流出か、放送への影響は確認されず - テレ朝","url":"https://www.security-next.com/194064","source":"security-next","category":"incident","publishedAt":"2026-12-11T11:13:10.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
+    {"title":"「楽天証券離れ」止まらず？　松井証券への国内株移管、12月は20倍の見込み","url":"https://www.itmedia.co.jp/news/article/2612/11/2000003971/","source":"itmedia","category":"other","publishedAt":"2026-12-11T10:03:36.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
     {"title":"F5のAIセキュリティ製品に脆弱性 - 悪用を確認","url":"https://www.security-next.com/194082","source":"security-next","category":"vuln","publishedAt":"2026-12-11T09:08:54.000Z","firstSeenAt":"2026-12-11T09:15:23.428Z"},
     {"title":"「GitLab」に脆弱性30件 - パイプラインの認可不備などを修正","url":"https://www.security-next.com/194076","source":"security-next","category":"vuln","publishedAt":"2026-12-11T08:13:29.000Z","firstSeenAt":"2026-12-11T09:15:23.428Z"},
     {"title":"「FortiManager」「FortiAnalyzer」に複数脆弱性 - 悪用も確認","url":"https://www.security-next.com/194056","source":"security-next","category":"vuln","publishedAt":"2026-12-11T07:39:06.000Z","firstSeenAt":"2026-12-11T09:15:23.428Z"},
