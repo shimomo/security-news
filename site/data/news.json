@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:33:56.673Z",
+  "updatedAt": "2026-12-13T07:35:57.259Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,16 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"国税庁の公売電子入札システムが不正アクセスを受け232人分の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/120758","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:45.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表","url":"https://cybersecurity-jp.com/news/120759","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"トライアルHD傘下のSU-PAYが不正アクセスを受け約1万300名の個人情報が流出","url":"https://cybersecurity-jp.com/news/120760","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"楽天証券が初会見 テスト環境の本番データ流出で約441万件の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/120761","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:43.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"ゴールドウインがECサイトへの不正アクセスを発表し顧客情報が外部に持ち出された可能性","url":"https://cybersecurity-jp.com/news/120762","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:43.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"雨風太陽のポケットマルシェで不正アクセス サービス停止し1,696人の情報漏えいを確認","url":"https://cybersecurity-jp.com/news/120765","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:42.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"Microsoft .NET FrameworkのNemesIIS脆弱性 悪用が急拡大","url":"https://cybersecurity-jp.com/news/120766","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-13T00:29:42.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"JVN、Siemens製品の2026年12月分更新と12月10日分のCISA ICS注意喚起を公表","url":"https://cybersecurity-jp.com/news/120767","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-13T00:29:42.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"ブレイブソフトのeventosに不正アクセス、74社の約198万件が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/120763","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:28:23.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
+    {"title":"MicrosoftがIISの悪用ゼロデイCVE-2026-105519を定例外更新で修正","url":"https://cybersecurity-jp.com/news/120737","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-13T00:18:46.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
     {"title":"Amadeus のシステム障害による多数の国内線欠航についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/12/012155","source":"piyolog","category":"other","publishedAt":"2026-12-11T16:21:55.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
     {"title":"「BIG-IP APM」に深刻な脆弱性 - すでに悪用を確認","url":"https://www.security-next.com/194087","source":"security-next","category":"vuln","publishedAt":"2026-12-11T14:53:38.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
     {"title":"信用情報センターで個人情報流出の可能性 - 全銀協","url":"https://www.security-next.com/194095","source":"security-next","category":"incident","publishedAt":"2026-12-11T13:18:19.000Z","firstSeenAt":"2026-12-12T02:33:56.673Z"},
