@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:35:57.259Z",
+  "updatedAt": "2026-12-14T00:55:46.325Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,24 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"先週注目された記事（2026年12月6日〜2026年12月12日）","url":"https://www.security-next.com/194136","source":"security-next","category":"other","publishedAt":"2026-12-14T00:38:53.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"「Samba」に深刻な脆弱性 - 修正版が公開","url":"https://www.security-next.com/194113","source":"security-next","category":"vuln","publishedAt":"2026-12-14T00:38:09.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"英国、サイバー犯罪の捜査対象者に性犯罪容疑者向けと同種の行動制限を計画 専門家は効果に疑問","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57040.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-13T23:10:05.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"イードが運営する2媒体の会員情報漏えい、業務システムの脆弱性を悪用","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:10:02.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"JPCERT/CC「ベストレポーター賞 2026」発表、不審メールを350件超報告した伊藤忠サイバー＆インテリジェンス 武田康博氏が受賞","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57038.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-13T23:05:20.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"情報セキュリティ関連予算は増額基調が続く見通し ～ ＭＭ総研調査","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57037.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-13T23:05:18.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"楽天証券の情報漏えい、検証環境で「未加工の本番データ」を規定違反で利用 WAFの設定不備と重なり侵入許す","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57036.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:17.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"ダークウェブでの会員情報販売報道、楽天グループが「事実確認されず」と見解","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57035.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-13T23:05:16.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"西武「SEIBU PRINCE CLUB」会員約286万人の個人情報が漏えい、アプリ向けの照会機能に第三者が直接アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:15.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"PASMOがカードからAndroidへの移行機能を停止 ～ 西武「SEIBU PRINCE CLUB」会員情報漏えいを受け","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:14.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"「モンベル・ウェブサイト」に不正アクセス、のべ約439万件の個人情報漏えい","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57032.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:13.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"関西のデジタル乗車券「スルッとQRtto」基盤に不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:09.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"森ビルホスピタリティ、アークヒルズクラブ会員専用ページへの不正アクセスで最大1,200名の情報漏えい懸念","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:06.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"ビックカメラの一部システムに不正アクセス、配送に関する情報と取引先情報が漏えいした可能性","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:05:02.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":".NET Framework脆弱性「NemesIIS」の国内被害確認、MSはIISの別件にも定例外パッチを公開","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57028.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-13T23:00:14.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"Stichting NLnet Labs製Unboundにサービス運用妨害（DoS）につながる脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57027.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-13T23:00:12.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"Apache OpenOfficeのインストーラにDLL読み込みに関する脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57026.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-13T23:00:08.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"GMOサイバー攻撃ネットde診断 ASMに「資産のラベリング」「自動トリアージ」機能追加","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:00:03.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
     {"title":"国税庁の公売電子入札システムが不正アクセスを受け232人分の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/120758","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:45.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
     {"title":"はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表","url":"https://cybersecurity-jp.com/news/120759","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
     {"title":"トライアルHD傘下のSU-PAYが不正アクセスを受け約1万300名の個人情報が流出","url":"https://cybersecurity-jp.com/news/120760","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
