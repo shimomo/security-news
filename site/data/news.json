@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:55:46.325Z",
+  "updatedAt": "2026-12-14T19:17:01.999Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,21 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"NTT西の大学向け証明書発行サービスで侵害 - 証明書が流出か","url":"https://www.security-next.com/194161","source":"security-next","category":"incident","publishedAt":"2026-12-14T14:38:22.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"DB管理ツール「pgAdmin 4」に脆弱性14件 - 修正版を提供","url":"https://www.security-next.com/194109","source":"security-next","category":"vuln","publishedAt":"2026-12-14T14:18:53.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"カインズが会員管理システムへの不正アクセスを公表し会員番号38万件超が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/120847","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-14T07:59:19.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"ヨドバシカメラが外部連携システムへの不正アクセスでメールアドレス1,043万件の流出を発表","url":"https://cybersecurity-jp.com/news/120846","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-14T07:59:07.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"はてなブログへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/14/144323","source":"piyolog","category":"incident","publishedAt":"2026-12-14T05:43:23.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"社長なりすましLINE詐欺とは？4,500万円被害の手口と企業の対策","url":"https://cybersecurity-jp.com/column/120746","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-14T05:09:25.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"NemesIIS脆弱性とは？IIS・ASP.NETの対象と対策、侵害の確認方法","url":"https://cybersecurity-jp.com/column/120674","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-14T05:07:32.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"AIチャットの情報漏えいとは？Notion事案に学ぶ企業の対策","url":"https://cybersecurity-jp.com/column/120676","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-14T05:04:19.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"サーバー証明書の失効・再発行とは？12月19日までに企業がやること","url":"https://cybersecurity-jp.com/column/120821","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-14T03:08:09.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"「nginx」のアップデートが公開 - 脆弱性6件を修正","url":"https://www.security-next.com/194116","source":"security-next","category":"vuln","publishedAt":"2026-12-14T03:02:05.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"Vite開発サーバーのRCE脆弱性が悪用されCISAがKEV追加","url":"https://cybersecurity-jp.com/news/120820","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-14T03:00:22.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"PAN-OSのSAML認証に脆弱性 悪用の試みを確認しCISAがKEVに追加","url":"https://cybersecurity-jp.com/news/120819","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-14T03:00:09.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"ANAが不正アクセスの試みを検知しマイレージクラブ会員向けサービスを一時停止","url":"https://cybersecurity-jp.com/news/120818","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-14T02:59:49.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出","url":"https://www.security-next.com/194015","source":"security-next","category":"incident","publishedAt":"2026-12-14T02:24:20.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
+    {"title":"東芝テック製複合機に原稿が漏洩するおそれ - 初期設定から変更を","url":"https://www.security-next.com/194128","source":"security-next","category":"incident","publishedAt":"2026-12-14T01:00:51.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
     {"title":"先週注目された記事（2026年12月6日〜2026年12月12日）","url":"https://www.security-next.com/194136","source":"security-next","category":"other","publishedAt":"2026-12-14T00:38:53.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
     {"title":"「Samba」に深刻な脆弱性 - 修正版が公開","url":"https://www.security-next.com/194113","source":"security-next","category":"vuln","publishedAt":"2026-12-14T00:38:09.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
     {"title":"英国、サイバー犯罪の捜査対象者に性犯罪容疑者向けと同種の行動制限を計画 専門家は効果に疑問","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57040.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-13T23:10:05.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
@@ -28,6 +43,7 @@
     {"title":"Stichting NLnet Labs製Unboundにサービス運用妨害（DoS）につながる脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57027.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-13T23:00:12.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
     {"title":"Apache OpenOfficeのインストーラにDLL読み込みに関する脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57026.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-13T23:00:08.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
     {"title":"GMOサイバー攻撃ネットde診断 ASMに「資産のラベリング」「自動トリアージ」機能追加","url":"https://scan.netsecurity.ne.jp/article/2026/12/14/57025.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-13T23:00:03.000Z","firstSeenAt":"2026-12-14T00:55:46.325Z"},
+    {"title":"開発環境狙う攻撃、「Vite」脆弱性を悪用 - マルウェア展開","url":"https://www.security-next.com/194111","source":"security-next","category":"vuln","publishedAt":"2026-12-13T16:21:58.000Z","firstSeenAt":"2026-12-14T19:17:01.999Z"},
     {"title":"国税庁の公売電子入札システムが不正アクセスを受け232人分の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/120758","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:45.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
     {"title":"はてなが「はてなブログ」の脆弱性悪用による不正アクセスで情報漏えいと128名のなりすまし被害を発表","url":"https://cybersecurity-jp.com/news/120759","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
     {"title":"トライアルHD傘下のSU-PAYが不正アクセスを受け約1万300名の個人情報が流出","url":"https://cybersecurity-jp.com/news/120760","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-13T00:29:44.000Z","firstSeenAt":"2026-12-13T07:35:57.259Z"},
