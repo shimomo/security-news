@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:34:48.106Z",
+  "updatedAt": "2026-12-16T19:27:42.804Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,14 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"AIペネトレーションテスト基盤「Cairn」を使った中国語話者の攻撃活動についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/17/020343","source":"piyolog","category":"other","publishedAt":"2026-12-16T17:03:43.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"お名前 .com レンタルサーバーへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/17/015951","source":"piyolog","category":"incident","publishedAt":"2026-12-16T16:59:51.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"Oracle Database の脆弱性 CVE-2026-127507(Oracle24Shell)についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/17/015702","source":"piyolog","category":"vuln","publishedAt":"2026-12-16T16:57:02.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/17/015201","source":"piyolog","category":"vuln","publishedAt":"2026-12-16T16:52:01.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出","url":"https://www.security-next.com/194275","source":"security-next","category":"incident","publishedAt":"2026-12-16T14:37:57.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"10月のフィッシングURL、約47％増 - 悪用ブランドは128件に","url":"https://www.security-next.com/193237","source":"security-next","category":"other","publishedAt":"2026-12-16T13:44:31.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"ランサム被害の疑い、約30社の新聞番組表に影響 - 日刊スポーツ","url":"https://www.security-next.com/194011","source":"security-next","category":"incident","publishedAt":"2026-12-16T13:10:41.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
+    {"title":"会員サービスで第三者が個人情報を参照 - 西武HD","url":"https://www.security-next.com/193896","source":"security-next","category":"other","publishedAt":"2026-12-16T12:29:05.000Z","firstSeenAt":"2026-12-16T19:27:42.804Z"},
     {"title":"「サイボウズ リモートサービス」にDoS脆弱性 - 6月に修正済み","url":"https://www.security-next.com/194272","source":"security-next","category":"vuln","publishedAt":"2026-12-16T06:56:21.000Z","firstSeenAt":"2026-12-16T08:34:48.106Z"},
     {"title":"「Firefox 162.0.1」が公開 - 重要度「高」の脆弱性を修正","url":"https://www.security-next.com/194289","source":"security-next","category":"vuln","publishedAt":"2026-12-16T06:43:48.000Z","firstSeenAt":"2026-12-16T08:34:48.106Z"},
     {"title":"VPN機器の脆弱性対策はなぜ後回しになるのか—人を増やさずに侵入リスクを抑える、国産フルマネージドSASE「Verona」","url":"https://cybersecurity-jp.com/interview/120457","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-16T04:04:13.000Z","firstSeenAt":"2026-12-16T08:34:48.106Z"},
