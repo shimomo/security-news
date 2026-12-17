@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:51:25.084Z",
+  "updatedAt": "2026-12-17T17:55:34.425Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,9 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"Oracle、月例更新でのべ305件の修正パッチを提供","url":"https://www.security-next.com/194378","source":"security-next","category":"vuln","publishedAt":"2026-12-17T13:51:14.000Z","firstSeenAt":"2026-12-17T17:55:34.425Z"},
+    {"title":"ECサイト「Just MyShop」で個人情報流出の可能性 - ジャストシステム","url":"https://www.security-next.com/194213","source":"security-next","category":"incident","publishedAt":"2026-12-17T13:31:32.000Z","firstSeenAt":"2026-12-17T17:55:34.425Z"},
+    {"title":"委託先が個人情報を再委託先へ提供 - 協会けんぽ","url":"https://www.security-next.com/194349","source":"security-next","category":"other","publishedAt":"2026-12-17T11:55:13.000Z","firstSeenAt":"2026-12-17T17:55:34.425Z"},
     {"title":"愛媛銀行の委託先SBIネオバンキングシステムが不正アクセスを受け顧客情報が漏えい","url":"https://cybersecurity-jp.com/news/121005","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-17T08:02:32.000Z","firstSeenAt":"2026-12-17T09:51:25.084Z"},
     {"title":"VMware vCenterの認証回避の脆弱性が悪用されCISAがKEVに追加","url":"https://cybersecurity-jp.com/news/121004","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-17T07:59:38.000Z","firstSeenAt":"2026-12-17T09:51:25.084Z"},
     {"title":"個人情報保護委員会とパーク24などへの行政指導 タイムズカー679万人分漏えい","url":"https://cybersecurity-jp.com/news/121003","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-17T07:56:54.000Z","firstSeenAt":"2026-12-17T09:51:25.084Z"},
