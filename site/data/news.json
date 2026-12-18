@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:46:49.057Z",
+  "updatedAt": "2026-12-18T19:46:07.728Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,10 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"「コナミスタイル」、登録者や配送先が流出した可能性","url":"https://www.security-next.com/194414","source":"security-next","category":"incident","publishedAt":"2026-12-18T13:58:35.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
+    {"title":"米当局、悪用カタログに脆弱性3件を追加 - PingAMやDrupalなど","url":"https://www.security-next.com/194458","source":"security-next","category":"vuln","publishedAt":"2026-12-18T13:55:05.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
+    {"title":"VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内","url":"https://www.security-next.com/194446","source":"security-next","category":"vuln","publishedAt":"2026-12-18T13:36:01.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
+    {"title":"サービス申込システムから本人確認書類が流出 - 北陸電力G会社","url":"https://www.security-next.com/194020","source":"security-next","category":"incident","publishedAt":"2026-12-18T12:53:29.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
     {"title":"サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS","url":"https://www.itmedia.co.jp/news/article/2612/18/2000004197/","source":"itmedia","category":"other","publishedAt":"2026-12-18T10:08:51.000Z","firstSeenAt":"2026-12-18T12:46:49.057Z"},
     {"title":"PHP脆弱性で即日終了したゲーム「ワールドクエスト」　運営者に聞いた当時の葛藤──決断までの20分","url":"https://www.itmedia.co.jp/news/article/2612/18/2000004113/","source":"itmedia","category":"vuln","publishedAt":"2026-12-18T08:00:00.000Z","firstSeenAt":"2026-12-18T12:46:49.057Z"},
     {"title":"Drupal coreのJSON:APIに情報漏えいの脆弱性 悪用確認済みで修正版を公開","url":"https://cybersecurity-jp.com/news/121076","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-18T07:22:21.000Z","firstSeenAt":"2026-12-18T12:46:49.057Z"},
