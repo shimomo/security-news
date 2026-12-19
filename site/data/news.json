@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:46:07.728Z",
+  "updatedAt": "2026-12-19T09:14:14.603Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,15 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121140","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:29.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表","url":"https://cybersecurity-jp.com/news/121139","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:24.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"一括資料請求・ログイン機能終了のお知らせ","url":"https://cybersecurity-jp.com/topics/121135","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-19T04:26:25.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"PHPが緊急を含む15件の脆弱性を修正、mod_phpなど特定構成に影響","url":"https://cybersecurity-jp.com/news/121088","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-19T04:03:05.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"内部APIの外部公開とは？情報漏えいの原因と企業の対策","url":"https://cybersecurity-jp.com/column/121093","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T04:02:37.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"ジモティーで本人確認機能の仕様が悪用され9,351人分のニックネームなどが漏えい","url":"https://cybersecurity-jp.com/news/121119","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T04:00:11.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"年末年始の計画停止とは？セキュリティ対策と判断のポイント","url":"https://cybersecurity-jp.com/column/121091","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-19T03:59:58.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"エンが開発環境への不正アクセスを発表 過去の個人情報約22万件が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121089","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T03:57:04.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
+    {"title":"BANDAI SPIRITSの委託先が不正アクセス被害、最大4万1,807人の情報漏えい","url":"https://cybersecurity-jp.com/news/121090","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T03:56:57.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
     {"title":"「コナミスタイル」、登録者や配送先が流出した可能性","url":"https://www.security-next.com/194414","source":"security-next","category":"incident","publishedAt":"2026-12-18T13:58:35.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
     {"title":"米当局、悪用カタログに脆弱性3件を追加 - PingAMやDrupalなど","url":"https://www.security-next.com/194458","source":"security-next","category":"vuln","publishedAt":"2026-12-18T13:55:05.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
     {"title":"VMware製品にKubernetes由来のクリティカル脆弱性 - 回避策を案内","url":"https://www.security-next.com/194446","source":"security-next","category":"vuln","publishedAt":"2026-12-18T13:36:01.000Z","firstSeenAt":"2026-12-18T19:46:07.728Z"},
