@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:14:14.603Z",
+  "updatedAt": "2026-12-19T15:00:25.133Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,7 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし","url":"https://www.itmedia.co.jp/news/article/2612/19/2000004207/","source":"itmedia","category":"incident","publishedAt":"2026-12-19T09:56:09.000Z","firstSeenAt":"2026-12-19T15:00:25.133Z"},
     {"title":"ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121140","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:29.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
     {"title":"NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表","url":"https://cybersecurity-jp.com/news/121139","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:24.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
     {"title":"一括資料請求・ログイン機能終了のお知らせ","url":"https://cybersecurity-jp.com/topics/121135","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-19T04:26:25.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
