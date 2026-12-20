@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:00:25.133Z",
+  "updatedAt": "2026-12-20T05:01:32.169Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,10 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"JR東日本がえきねっとの不正アクセスでJRE ID 13,336人分の漏えいを発表","url":"https://cybersecurity-jp.com/news/121157","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-20T00:03:10.000Z","firstSeenAt":"2026-12-20T05:01:32.169Z"},
+    {"title":"エムスリーの海外子会社群が不正アクセス被害を受け個人情報漏えいとギフト券被害が発生","url":"https://cybersecurity-jp.com/news/121156","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-20T00:03:05.000Z","firstSeenAt":"2026-12-20T05:01:32.169Z"},
+    {"title":"マイナポイント第2弾事務局で不正アクセス、問い合わせ記録など6万5,139件が漏えい","url":"https://cybersecurity-jp.com/news/121155","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-20T00:02:59.000Z","firstSeenAt":"2026-12-20T05:01:32.169Z"},
+    {"title":"パスワードマネージャーの自動入力のリスクとは？1Password「1Leak」の概要と対策","url":"https://cybersecurity-jp.com/column/121158","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-19T23:56:38.000Z","firstSeenAt":"2026-12-20T05:01:32.169Z"},
     {"title":"1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし","url":"https://www.itmedia.co.jp/news/article/2612/19/2000004207/","source":"itmedia","category":"incident","publishedAt":"2026-12-19T09:56:09.000Z","firstSeenAt":"2026-12-19T15:00:25.133Z"},
     {"title":"ファミリーマートの印刷アプリに不正アクセス、サムネイル画像36万5,303件が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121140","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:29.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
     {"title":"NHK文化センターが不正アクセスで受講者約121万人分の個人情報漏えいを発表","url":"https://cybersecurity-jp.com/news/121139","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-19T08:14:24.000Z","firstSeenAt":"2026-12-19T09:14:14.603Z"},
