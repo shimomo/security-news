@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T10:35:58.256Z",
+  "updatedAt": "2026-12-21T21:04:10.693Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
-    {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":false,"error":"HTTP 502"},
+    {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
     {"id":"cybersecurity-jp","name":"サイバーセキュリティ.com","site":"https://cybersecurity-jp.com/","ok":true},
     {"id":"itmedia","name":"ITmedia NEWS","site":"https://www.itmedia.co.jp/news/security/","ok":true},
     {"id":"piyolog","name":"piyolog","site":"https://piyolog.hatenadiary.jp/","ok":true},
@@ -10,6 +10,10 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"開発終了の「Apache Submarine」に脆弱性 - 修正予定なし","url":"https://www.security-next.com/194122","source":"security-next","category":"vuln","publishedAt":"2026-12-21T13:39:18.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
+    {"title":"通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ","url":"https://www.security-next.com/194208","source":"security-next","category":"incident","publishedAt":"2026-12-21T11:46:53.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
+    {"title":"「Dell ThinOS」に深刻な脆弱性 - 10月の更新で対処","url":"https://www.security-next.com/194501","source":"security-next","category":"vuln","publishedAt":"2026-12-21T10:39:25.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
+    {"title":"損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス","url":"https://www.itmedia.co.jp/news/article/2612/21/2000004258/","source":"itmedia","category":"incident","publishedAt":"2026-12-21T10:30:56.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
     {"title":"ConnectWiseのバックアップ製品に深刻な脆弱性 - 認証回避のおそれ","url":"https://www.security-next.com/194509","source":"security-next","category":"vuln","publishedAt":"2026-12-21T10:13:42.000Z","firstSeenAt":"2026-12-21T10:35:58.256Z"},
     {"title":"エイシスのCi-enで不正アクセス続報、クリエイター2万4,756名の情報が閲覧可能な状態に","url":"https://cybersecurity-jp.com/news/121246","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-21T10:05:19.000Z","firstSeenAt":"2026-12-21T10:35:58.256Z"},
     {"title":"カインズが不正アクセス第三報を公表、会員情報最大175万8,036件に漏えいの可能性","url":"https://cybersecurity-jp.com/news/121245","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-21T10:05:11.000Z","firstSeenAt":"2026-12-21T10:35:58.256Z"},
