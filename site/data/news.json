@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:40:45.545Z",
+  "updatedAt": "2026-12-22T10:14:50.742Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,7 +10,13 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/182340","source":"piyolog","category":"other","publishedAt":"2026-12-22T09:23:40.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
+    {"title":"「Movable Type」に悪用確認済みの脆弱性 - 今月2度目","url":"https://www.security-next.com/194555","source":"security-next","category":"vuln","publishedAt":"2026-12-22T08:49:04.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
+    {"title":"ココスジャパンのテイクアウトサイトで不正アクセス 顧客情報114万件が閲覧された可能性","url":"https://cybersecurity-jp.com/news/121338","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-22T07:47:20.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
+    {"title":"注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)","url":"https://www.jpcert.or.jp/at/2026/at260042.html","source":"jpcert","category":"vuln","publishedAt":"2026-12-22T06:58:00.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
+    {"title":"skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/152809","source":"piyolog","category":"other","publishedAt":"2026-12-22T06:28:09.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"システム管理ツール「Webmin」に認証回避の脆弱性","url":"https://www.security-next.com/194534","source":"security-next","category":"vuln","publishedAt":"2026-12-22T02:13:21.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
+    {"title":"ヤマハ製の無線LANアクセスポイント7モデルに脆弱性","url":"https://www.security-next.com/194515","source":"security-next","category":"vuln","publishedAt":"2026-12-22T02:07:28.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"三井住友信託銀行の「三井住友信託ライフガイド」への不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/110631","source":"piyolog","category":"incident","publishedAt":"2026-12-22T02:06:31.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
     {"title":"データウェアハウス製品「Netezza Appliance」で200件超の脆弱性を修正","url":"https://www.security-next.com/194507","source":"security-next","category":"vuln","publishedAt":"2026-12-22T01:19:33.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
     {"title":"銀行アプリの不正送金とは？古いOSのスマホが狙われる手口と対策","url":"https://cybersecurity-jp.com/column/121257","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-22T00:42:03.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
@@ -29,6 +35,7 @@
     {"title":"Cloudbase、NECグループを通じ国産クラウドセキュリティプラットフォーム「Cloudbase」の販売開始","url":"https://scan.netsecurity.ne.jp/article/2026/12/22/57118.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-21T23:00:12.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
     {"title":"SMS認証は7割減少 セキュリティ質問も5割減少 突破されやすい従来型認証の廃止が日本で急速に進む ～ Okta年次レポート","url":"https://scan.netsecurity.ne.jp/article/2026/12/22/57117.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-21T23:00:07.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
     {"title":"Proofpoint、2026年Gartner Magic QuadrantのEメールセキュリティ部門で「リーダー」に選出","url":"https://scan.netsecurity.ne.jp/article/2026/12/22/57116.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-21T23:00:03.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
+    {"title":"「Movable Type」における複数の脆弱性について（JVN#87281170）","url":"https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html","source":"ipa","category":"vuln","publishedAt":"2026-12-21T15:00:00.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"開発終了の「Apache Submarine」に脆弱性 - 修正予定なし","url":"https://www.security-next.com/194122","source":"security-next","category":"vuln","publishedAt":"2026-12-21T13:39:18.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
     {"title":"通販サイトで個人情報流出、大半は2013年以前のデータ - ラコステ","url":"https://www.security-next.com/194208","source":"security-next","category":"incident","publishedAt":"2026-12-21T11:46:53.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
     {"title":"「Dell ThinOS」に深刻な脆弱性 - 10月の更新で対処","url":"https://www.security-next.com/194501","source":"security-next","category":"vuln","publishedAt":"2026-12-21T10:39:25.000Z","firstSeenAt":"2026-12-21T21:04:10.693Z"},
