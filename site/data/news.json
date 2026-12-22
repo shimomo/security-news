@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:14:50.742Z",
+  "updatedAt": "2026-12-22T19:20:12.094Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,14 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"確定拠出年金の案内システムで個人情報流出か - 三井住友信託銀","url":"https://www.security-next.com/194537","source":"security-next","category":"incident","publishedAt":"2026-12-22T14:38:28.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"「全国書店ネットワークe-hon」、会員情報流出の可能性","url":"https://www.security-next.com/194548","source":"security-next","category":"incident","publishedAt":"2026-12-22T14:07:45.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"NHK ONEへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/230245","source":"piyolog","category":"incident","publishedAt":"2026-12-22T14:02:45.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"マンション管理向け振込承認サービスで情報流出か - りそな銀","url":"https://www.security-next.com/194336","source":"security-next","category":"incident","publishedAt":"2026-12-22T13:59:46.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"マイナポータル関連システムへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/215554","source":"piyolog","category":"incident","publishedAt":"2026-12-22T12:55:54.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"「Movable Type」の脆弱性CVE-2026-144980などについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/215112","source":"piyolog","category":"vuln","publishedAt":"2026-12-22T12:51:12.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"「iOS」などのゼロデイ脆弱性を修正 - Apple","url":"https://www.security-next.com/194562","source":"security-next","category":"vuln","publishedAt":"2026-12-22T12:05:58.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
+    {"title":"防犯グッズの通販サイトに不正アクセス - 顧客情報流出の可能性","url":"https://www.security-next.com/194418","source":"security-next","category":"incident","publishedAt":"2026-12-22T11:47:22.000Z","firstSeenAt":"2026-12-22T19:20:12.094Z"},
     {"title":"iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/182340","source":"piyolog","category":"other","publishedAt":"2026-12-22T09:23:40.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"「Movable Type」に悪用確認済みの脆弱性 - 今月2度目","url":"https://www.security-next.com/194555","source":"security-next","category":"vuln","publishedAt":"2026-12-22T08:49:04.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"ココスジャパンのテイクアウトサイトで不正アクセス 顧客情報114万件が閲覧された可能性","url":"https://cybersecurity-jp.com/news/121338","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-22T07:47:20.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
