@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:00:28.842Z",
+  "updatedAt": "2026-12-23T18:59:43.262Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,10 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"複数システムが侵害、個人情報流出 - ユナイテッドアローズ","url":"https://www.security-next.com/194600","source":"security-next","category":"incident","publishedAt":"2026-12-23T14:12:29.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
+    {"title":"「ServiceNow AI Platform」にクリティカル脆弱性 - 修正前に悪用も","url":"https://www.security-next.com/194593","source":"security-next","category":"vuln","publishedAt":"2026-12-23T13:10:13.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
+    {"title":"「NHK ONE」に不正アクセス - 第三者によるPW再設定も","url":"https://www.security-next.com/194595","source":"security-next","category":"incident","publishedAt":"2026-12-23T10:51:45.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
+    {"title":"学内システムに侵害の痕跡、個人情報が流出か - 新潟県立看護大","url":"https://www.security-next.com/193765","source":"security-next","category":"incident","publishedAt":"2026-12-23T10:45:28.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
     {"title":"東京商工リサーチの企業情報検索サービスに不正アクセス、最大約434万社の情報が閲覧された可能性","url":"https://cybersecurity-jp.com/news/121457","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T07:46:11.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
     {"title":"日本専門医機構の委託先がサイバー攻撃を受け医師の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/121458","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T07:43:19.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
     {"title":"日立製ストレージ複製管理ソフトに複数のクリティカル脆弱性","url":"https://www.security-next.com/194619","source":"security-next","category":"vuln","publishedAt":"2026-12-23T05:16:02.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
