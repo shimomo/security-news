@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:24:33.057Z",
+  "updatedAt": "2026-12-23T10:00:28.842Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,20 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"東京商工リサーチの企業情報検索サービスに不正アクセス、最大約434万社の情報が閲覧された可能性","url":"https://cybersecurity-jp.com/news/121457","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T07:46:11.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"日本専門医機構の委託先がサイバー攻撃を受け医師の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/121458","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T07:43:19.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"日立製ストレージ複製管理ソフトに複数のクリティカル脆弱性","url":"https://www.security-next.com/194619","source":"security-next","category":"vuln","publishedAt":"2026-12-23T05:16:02.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"iPhoneが広告で感染？攻撃ツールCoruna・DarkSwordと企業の対策","url":"https://cybersecurity-jp.com/column/121369","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-23T04:20:57.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"JR東日本のJRE MALLに不正アクセス 会員最大15万268人の情報が漏えい","url":"https://cybersecurity-jp.com/news/121367","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:14:25.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"東京科学大学が不正アクセスで約16万人分の個人情報漏えいのおそれを公表","url":"https://cybersecurity-jp.com/news/121411","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:13:34.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"NHK ONEのアカウント管理システムに不正アクセスがあり1,871件の個人情報が漏えい","url":"https://cybersecurity-jp.com/news/121412","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:13:34.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"デジタル庁のマイナポータル関連システムで不正アクセス、電子申請など停止","url":"https://cybersecurity-jp.com/news/121414","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:13:33.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"スターバックス コーヒー ジャパンの会員サービスに不正アクセス 延べ約93万件読み取り","url":"https://cybersecurity-jp.com/news/121410","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:13:20.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"八十二長野銀行が委託先システムへの不正アクセスで約4万5,000件の手続き情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121368","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T04:05:52.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"Movable Typeに緊急の脆弱性4件 1件は攻撃を観測済み 12月1日の修正版も対象","url":"https://cybersecurity-jp.com/news/121366","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-23T04:04:23.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"NVIDIAのAI推論処理用フレームワークに深刻な脆弱性","url":"https://www.security-next.com/194613","source":"security-next","category":"vuln","publishedAt":"2026-12-23T03:54:54.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"「macOS」にアップデート、脆弱性へ対応 - 「Safari」にも更新版","url":"https://www.security-next.com/194605","source":"security-next","category":"vuln","publishedAt":"2026-12-23T03:32:50.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
+    {"title":"年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/23/103620","source":"piyolog","category":"incident","publishedAt":"2026-12-23T01:36:20.000Z","firstSeenAt":"2026-12-23T10:00:28.842Z"},
     {"title":"警視庁の運転免許学科試験の予約で取り入れられたボット対策についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/23/101404","source":"piyolog","category":"other","publishedAt":"2026-12-23T01:14:04.000Z","firstSeenAt":"2026-12-23T01:24:33.057Z"},
     {"title":"「ServiceNow」や「iOS」の脆弱性悪用に注意喚起 - 米当局","url":"https://www.security-next.com/194588","source":"security-next","category":"vuln","publishedAt":"2026-12-23T00:18:12.000Z","firstSeenAt":"2026-12-23T01:24:33.057Z"},
     {"title":"Weekly Report: Google Chromeに複数の脆弱性","url":"https://www.jpcert.or.jp/wr/2026/wr261223.html#1","source":"jpcert","category":"vuln","publishedAt":"2026-12-23T00:10:00.000Z","firstSeenAt":"2026-12-23T01:24:33.057Z"},
