@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:29:06.808Z",
+  "updatedAt": "2026-12-24T10:24:18.024Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,13 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"電子マネー「majica」関連サーバに不正アクセス - ドンキ親会社","url":"https://www.security-next.com/194602","source":"security-next","category":"incident","publishedAt":"2026-12-24T08:01:42.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"ドスパラ運営のサードウェーブが不正アクセスを受け727万5,328人分の情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121549","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T07:11:43.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"LivePocketがメール配信委託先経由の不正アクセスでメールアドレス1,039万件余の漏えいを発表","url":"https://cybersecurity-jp.com/news/121546","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T07:09:50.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"IBMの認証基盤に脆弱性 - 64件が「クリティカル」相当","url":"https://www.security-next.com/194667","source":"security-next","category":"vuln","publishedAt":"2026-12-24T06:33:28.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"Adobe、「AEM」など4製品にセキュ更新 - 深刻な脆弱性を修正","url":"https://www.security-next.com/194660","source":"security-next","category":"vuln","publishedAt":"2026-12-24T03:16:40.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"「CatDV Server」などの脆弱性悪用に注意喚起 - 米当局","url":"https://www.security-next.com/194644","source":"security-next","category":"vuln","publishedAt":"2026-12-24T02:42:01.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
+    {"title":"サントリーでシステム侵害 - 個人情報が流出、出荷にも一時影響","url":"https://www.security-next.com/194656","source":"security-next","category":"incident","publishedAt":"2026-12-24T02:38:26.000Z","firstSeenAt":"2026-12-24T10:24:18.024Z"},
     {"title":"Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増","url":"https://www.itmedia.co.jp/news/article/2612/24/2000004362/","source":"itmedia","category":"incident","publishedAt":"2026-12-24T00:23:21.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
     {"title":"きらやか銀行と仙台銀行がTOPPAN管理システムへの不正アクセスで特設ページに切替","url":"https://cybersecurity-jp.com/news/121475","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T00:12:42.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
     {"title":"サントリーHDが出荷管理サーバーへの不正アクセスで従業員や家族ら13万人超の情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121494","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T23:58:09.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
@@ -100,7 +107,7 @@
     {"title":"iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/182340","source":"piyolog","category":"other","publishedAt":"2026-12-22T09:23:40.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"「Movable Type」に悪用確認済みの脆弱性 - 今月2度目","url":"https://www.security-next.com/194555","source":"security-next","category":"vuln","publishedAt":"2026-12-22T08:49:04.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"ココスジャパンのテイクアウトサイトで不正アクセス 顧客情報114万件が閲覧された可能性","url":"https://cybersecurity-jp.com/news/121338","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-22T07:47:20.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
-    {"title":"注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)","url":"https://www.jpcert.or.jp/at/2026/at260042.html","source":"jpcert","category":"vuln","publishedAt":"2026-12-22T06:58:00.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
+    {"title":"注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)","url":"https://www.jpcert.or.jp/at/2026/at260042.html","source":"jpcert","category":"vuln","publishedAt":"2026-12-22T06:58:00.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/22/152809","source":"piyolog","category":"other","publishedAt":"2026-12-22T06:28:09.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
     {"title":"システム管理ツール「Webmin」に認証回避の脆弱性","url":"https://www.security-next.com/194534","source":"security-next","category":"vuln","publishedAt":"2026-12-22T02:13:21.000Z","firstSeenAt":"2026-12-22T02:40:45.545Z"},
     {"title":"ヤマハ製の無線LANアクセスポイント7モデルに脆弱性","url":"https://www.security-next.com/194515","source":"security-next","category":"vuln","publishedAt":"2026-12-22T02:07:28.000Z","firstSeenAt":"2026-12-22T10:14:50.742Z"},
