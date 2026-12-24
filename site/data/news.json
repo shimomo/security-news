@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:59:43.262Z",
+  "updatedAt": "2026-12-24T01:29:06.808Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,24 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増","url":"https://www.itmedia.co.jp/news/article/2612/24/2000004362/","source":"itmedia","category":"incident","publishedAt":"2026-12-24T00:23:21.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"きらやか銀行と仙台銀行がTOPPAN管理システムへの不正アクセスで特設ページに切替","url":"https://cybersecurity-jp.com/news/121475","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T00:12:42.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"サントリーHDが出荷管理サーバーへの不正アクセスで従業員や家族ら13万人超の情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121494","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T23:58:09.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"じゃんぱらが委託先経由の不正アクセスで78万673件の個人情報漏えいを発表","url":"https://cybersecurity-jp.com/news/121493","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-23T23:54:08.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Cloudbase Blog 第16回 AWS re:Invent 2026 現地レポート「攻撃が届かないCriticalより 届くHighを先に直す」","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57157.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-23T23:15:03.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"エージェント型 AI がサイバー攻撃の経済原理を根本から変える ～ Arctic Wolf 2027年セキュリティ予測","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57156.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-23T23:10:03.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"総務省の「e-Micro」に不正アクセス、認証ソフトウェアの脆弱性を悪用","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-23T23:05:12.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"昭和女子大学がランサムウェア被害、公式HPやメールは復旧し教育活動を継続","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-23T23:05:09.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Aoba-BBTに不正アクセスで顧客・従業員情報流出、グループ英会話サービスにも侵入","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57153.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-23T23:05:06.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"カインズ、会員管理システムにも不正アクセス 38万件超が漏えいか","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57152.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-23T23:05:03.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"「暗号は炭鉱のカナリア」OpenAIアルトマン氏、AI暗号研究の進め方は米政府が決めるべきと表明","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57151.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-23T23:00:21.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Microsoft社長「AIは人間の制御から逃れつつある」 米議会に包括的AI安全法の早期成立を要請","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57150.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-23T23:00:18.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"WordPress用プラグインYoast SEO Freeに権限チェック欠如の脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57149.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-23T23:00:15.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Movable Typeに複数の脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57148.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-23T23:00:13.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"PHPにコマンドインジェクションにつながるおそれのある脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57147.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-23T23:00:10.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Node.js同梱のV8が実装するJSON.parse()にメモリ破損の脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57146.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-23T23:00:07.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"Cisco Secure Firewall ASAおよびSecure FTDにヒープベースのバッファーオーバーフローの脆弱性","url":"https://scan.netsecurity.ne.jp/article/2026/12/24/57145.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-23T23:00:03.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
+    {"title":"セキュリティ企業や関連組織が公表した2027年の脅威予測についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/24/074222","source":"piyolog","category":"other","publishedAt":"2026-12-23T22:42:22.000Z","firstSeenAt":"2026-12-24T01:29:06.808Z"},
     {"title":"複数システムが侵害、個人情報流出 - ユナイテッドアローズ","url":"https://www.security-next.com/194600","source":"security-next","category":"incident","publishedAt":"2026-12-23T14:12:29.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
     {"title":"「ServiceNow AI Platform」にクリティカル脆弱性 - 修正前に悪用も","url":"https://www.security-next.com/194593","source":"security-next","category":"vuln","publishedAt":"2026-12-23T13:10:13.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
     {"title":"「NHK ONE」に不正アクセス - 第三者によるPW再設定も","url":"https://www.security-next.com/194595","source":"security-next","category":"incident","publishedAt":"2026-12-23T10:51:45.000Z","firstSeenAt":"2026-12-23T18:59:43.262Z"},
