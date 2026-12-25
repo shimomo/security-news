@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:34:20.496Z",
+  "updatedAt": "2026-12-25T18:43:42.516Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,12 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"テイクアウトサイトの一時保管ファイルから情報流出か - ココス","url":"https://www.security-next.com/194597","source":"security-next","category":"incident","publishedAt":"2026-12-25T14:40:21.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
+    {"title":"通販システムで個人情報が流出 - アニメイト","url":"https://www.security-next.com/194060","source":"security-next","category":"incident","publishedAt":"2026-12-25T13:21:25.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
+    {"title":"顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス","url":"https://www.security-next.com/194269","source":"security-next","category":"incident","publishedAt":"2026-12-25T11:43:20.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
+    {"title":"PCショップの顧客情報が流出した可能性 - サードウェーブ","url":"https://www.security-next.com/194653","source":"security-next","category":"incident","publishedAt":"2026-12-25T11:23:51.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
+    {"title":"生徒の個人情報含む私物USBメモリを紛失 - 周南市","url":"https://www.security-next.com/194287","source":"security-next","category":"incident","publishedAt":"2026-12-25T09:35:28.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
+    {"title":"開示文書の墨塗り処理で不備、異なる手順で発生 - つくば市","url":"https://www.security-next.com/194724","source":"security-next","category":"other","publishedAt":"2026-12-25T09:33:44.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
     {"title":"デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表","url":"https://cybersecurity-jp.com/news/121630","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-25T09:06:55.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
     {"title":"“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004421/","source":"itmedia","category":"other","publishedAt":"2026-12-25T09:00:00.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
     {"title":"復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/25/173726","source":"piyolog","category":"other","publishedAt":"2026-12-25T08:37:26.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
