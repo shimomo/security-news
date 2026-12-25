@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:44:40.609Z",
+  "updatedAt": "2026-12-25T01:20:42.856Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,24 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"セキュリティ交流会開催のお知らせ","url":"https://cybersecurity-jp.com/topics/121593","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-25T01:11:31.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"東北電気保安協会で不正アクセス、顧客情報最大600万件が漏えいした可能性","url":"https://cybersecurity-jp.com/news/121560","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T23:57:54.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"JKAの競輪基幹システムに不正アクセス 全8開催順延と会員情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121561","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T23:53:10.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"カシオ計算機が委託先Yotpoの不正アクセスで顧客情報135万件漏えいの恐れ","url":"https://cybersecurity-jp.com/news/121562","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T23:45:06.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"今日もどこかで情報漏えい 第55回「2026年11月の情報漏えい」情報漏えい見舞金 各社比較","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57171.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:15:03.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"AI による攻撃コスト低下でこれまで手間に見合わなかった弱点も標的に ～ NEC 2026年 総括","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57170.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-24T23:10:03.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"法人向け集計サービス「アタボー5 on Azure」顧客2社でIISの脆弱性を突いた不正アクセスとランサムウェア侵入を確認","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57169.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:26.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"Web請求サービス「EGG-NAVI」に不正アクセス、NemesIISを悪用","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:24.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"コロプラの業務用端末に不正アクセス、「ジョーシス」で窃取された認証情報が用いられる","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57167.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:21.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"マイナポイント第2弾事務局に不正アクセス、個人情報漏えい","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:19.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"電算システムが運用する決済ゲートウェイサーバに不正アクセス、セキュリティ設定不備","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:15.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"2016年当時のメディア関係者メーリングリストの情報が漏えい ～ finetrackブランドサイトに不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:13.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"案内メールを模倣したフィッシングメールを多数確認 ～ ヨドバシカメラに不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:11.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"印影データ漏えいの事実は確認されず ～「ハンコヤドットコム」に不正アクセス 8,220件のカード情報が漏えい","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:07.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"「Just MyShop」に不正アクセス、最大148万5,216件の会員情報が閲覧可能な状態に","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57161.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:05.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"レンタルサーバサービス「WADAX byGMO」の「あんしんWPサーバー」に不正アクセス","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:05:03.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"AI と構造解析を組み合わせたソースコード診断ツール「AeyeSAST」一般提供開始","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57159.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-24T23:00:09.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
+    {"title":"身に覚えのないカード利用 ～ 「dカード」が不正利用調査に AI 導入","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57158.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-24T23:00:03.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
     {"title":"グループ共通のIDサービスに不正アクセス - 学研HD","url":"https://www.security-next.com/194699","source":"security-next","category":"incident","publishedAt":"2026-12-24T13:12:40.000Z","firstSeenAt":"2026-12-24T18:44:40.609Z"},
     {"title":"通販サイトで個人情報流出の可能性、調査を実施 - シヤチハタ","url":"https://www.security-next.com/194651","source":"security-next","category":"incident","publishedAt":"2026-12-24T12:55:31.000Z","firstSeenAt":"2026-12-24T18:44:40.609Z"},
     {"title":"ファンケルの通販サイト、個人情報が流出","url":"https://www.security-next.com/194539","source":"security-next","category":"incident","publishedAt":"2026-12-24T12:44:00.000Z","firstSeenAt":"2026-12-24T18:44:40.609Z"},
