@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:20:42.856Z",
+  "updatedAt": "2026-12-25T10:34:20.496Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,21 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"デジタル庁がマイナポータル電子申請への不正アクセスで約30万人の個人情報漏えいの可能性を発表","url":"https://cybersecurity-jp.com/news/121630","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-25T09:06:55.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」　米研究チームが検証","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004421/","source":"itmedia","category":"other","publishedAt":"2026-12-25T09:00:00.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"復旧や対策の後に再び攻撃にあったインシデント事例についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/25/173726","source":"piyolog","category":"other","publishedAt":"2026-12-25T08:37:26.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"業務システムから取引先の個人情報が流出 - B.LEAGUE","url":"https://www.security-next.com/194719","source":"security-next","category":"incident","publishedAt":"2026-12-25T08:24:11.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"【無料ガイド】相次ぐセキュリティインシデントから学ぶ MA・メール配信ツールのセキュリティ対策ガイド","url":"https://cybersecurity-jp.com/event/121342","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-25T07:10:52.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"アイリスプラザが不正アクセスの調査結果を公表し漏えいの可能性が最大約875万人に拡大","url":"https://cybersecurity-jp.com/news/121625","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-25T07:06:47.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"サポートセンターからのおしらせ：有料会員なのに「記事閲覧にはサブスクリプションへの登録が必要です」と表示","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57173.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-25T07:00:26.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"GitHub上に残る「ARTEX」の複製と派生版についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/25/154345","source":"piyolog","category":"other","publishedAt":"2026-12-25T06:43:45.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"「マイナポータル」に不正アクセス、約30万人分の情報漏えいか　一部はマイナンバーや口座番号も","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004415/","source":"itmedia","category":"incident","publishedAt":"2026-12-25T06:35:00.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"マイナポータル電子申請システム等へ不正アクセス 約30万人分の個人情報漏えいの可能性","url":"https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-25T06:20:03.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"BIMIとは？メールに公式ロゴを表示する仕組みと導入要件","url":"https://cybersecurity-jp.com/column/121563","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-25T05:20:29.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004391/","source":"itmedia","category":"other","publishedAt":"2026-12-25T04:30:37.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"Dellのシステム更新管理ツールに深刻な脆弱性 - 修正版を提供","url":"https://www.security-next.com/194709","source":"security-next","category":"vuln","publishedAt":"2026-12-25T02:21:39.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"競輪基幹システムで侵害 - 開催や決済に影響、情報流出のおそれも","url":"https://www.security-next.com/194711","source":"security-next","category":"incident","publishedAt":"2026-12-25T01:50:31.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
+    {"title":"Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者","url":"https://www.itmedia.co.jp/news/article/2612/25/2000004400/","source":"itmedia","category":"incident","publishedAt":"2026-12-25T01:38:45.000Z","firstSeenAt":"2026-12-25T10:34:20.496Z"},
     {"title":"セキュリティ交流会開催のお知らせ","url":"https://cybersecurity-jp.com/topics/121593","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-25T01:11:31.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
     {"title":"東北電気保安協会で不正アクセス、顧客情報最大600万件が漏えいした可能性","url":"https://cybersecurity-jp.com/news/121560","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T23:57:54.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
     {"title":"JKAの競輪基幹システムに不正アクセス 全8開催順延と会員情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121561","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-24T23:53:10.000Z","firstSeenAt":"2026-12-25T01:20:42.856Z"},
