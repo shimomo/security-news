@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:43:42.516Z",
+  "updatedAt": "2026-12-26T17:40:49.980Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,9 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/020600","source":"piyolog","category":"other","publishedAt":"2026-12-26T17:06:00.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
+    {"title":"ベネッセの会員サイトへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/011149","source":"piyolog","category":"incident","publishedAt":"2026-12-26T16:11:49.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
+    {"title":"2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/010343","source":"piyolog","category":"other","publishedAt":"2026-12-26T16:03:43.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
     {"title":"テイクアウトサイトの一時保管ファイルから情報流出か - ココス","url":"https://www.security-next.com/194597","source":"security-next","category":"incident","publishedAt":"2026-12-25T14:40:21.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
     {"title":"通販システムで個人情報が流出 - アニメイト","url":"https://www.security-next.com/194060","source":"security-next","category":"incident","publishedAt":"2026-12-25T13:21:25.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
     {"title":"顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス","url":"https://www.security-next.com/194269","source":"security-next","category":"incident","publishedAt":"2026-12-25T11:43:20.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
@@ -1348,7 +1351,6 @@
     {"title":"注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)","url":"https://www.jpcert.or.jp/at/2026/at260031.html","source":"jpcert","category":"vuln","publishedAt":"2026-10-14T02:25:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"},
     {"title":"Microsoft 製品の脆弱性対策について(2026年10月)","url":"https://www.ipa.go.jp/security/security-alert/2026/1014-ms.html","source":"ipa","category":"vuln","publishedAt":"2026-10-13T15:00:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"},
     {"title":"不正アクセスによる漏えい等の事案を踏まえ、速やかに実施すべき対策等について","url":"https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html","source":"ipa","category":"vuln","publishedAt":"2026-10-08T15:00:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"},
-    {"title":"「Movable Type」における複数の脆弱性について（JVN#91153973）","url":"https://www.ipa.go.jp/security/security-alert/2026/20261007-jvn.html","source":"ipa","category":"vuln","publishedAt":"2026-10-06T15:00:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"},
-    {"title":"NetScaler ADCおよびNetScaler Gatewayの脆弱性について(CVE-2026-88771、CVE-2026-88772等)","url":"https://www.ipa.go.jp/security/security-alert/2026/alert20260928.html","source":"ipa","category":"vuln","publishedAt":"2026-09-27T15:00:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"}
+    {"title":"「Movable Type」における複数の脆弱性について（JVN#91153973）","url":"https://www.ipa.go.jp/security/security-alert/2026/20261007-jvn.html","source":"ipa","category":"vuln","publishedAt":"2026-10-06T15:00:00.000Z","firstSeenAt":"2026-11-16T14:09:17.541Z"}
   ]
 }
