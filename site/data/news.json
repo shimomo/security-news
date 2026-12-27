@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T17:40:49.980Z",
+  "updatedAt": "2026-12-27T05:46:13.157Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,9 +10,18 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"CTログとは？証明書の透明性の仕組みと攻撃者に悪用されるリスク","url":"https://cybersecurity-jp.com/column/121686","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-26T23:47:08.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性","url":"https://cybersecurity-jp.com/news/121681","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:44:39.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"ログにカード情報が残る危険とは？漏えいの原因と点検・対策","url":"https://cybersecurity-jp.com/column/121684","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:41:05.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"REALITYのアバター配信アプリに不正アクセス、ユーザーID最大700万788件が流出","url":"https://cybersecurity-jp.com/news/121679","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:36:25.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"イケア・ジャパンの委託先が不正アクセス被害 会員約288万人分の情報漏えいの可能性","url":"https://cybersecurity-jp.com/news/121662","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:35:45.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"ニッセンオンライン不正アクセス第2報、ログイン閲覧中の10,012名の情報が漏えい","url":"https://cybersecurity-jp.com/news/121683","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:34:07.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"東京ガスファシリティサービス、委託先へのランサム攻撃で個人情報約65万5千件流出の恐れ","url":"https://cybersecurity-jp.com/news/121680","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:33:33.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
     {"title":"AIエージェント型の攻撃フレームワークを指す用語「AOF」についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/020600","source":"piyolog","category":"other","publishedAt":"2026-12-26T17:06:00.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
     {"title":"ベネッセの会員サイトへの不正アクセスについてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/011149","source":"piyolog","category":"incident","publishedAt":"2026-12-26T16:11:49.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
     {"title":"2026年に日本を狙ったKimsukyとみられる攻撃についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/27/010343","source":"piyolog","category":"other","publishedAt":"2026-12-26T16:03:43.000Z","firstSeenAt":"2026-12-26T17:40:49.980Z"},
+    {"title":"セカンドリテイリング、セカスト通販の不正アクセスでカード情報5万4059件が漏えい","url":"https://cybersecurity-jp.com/news/121644","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-25T23:38:00.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
+    {"title":"チューリッヒ生命保険が不正アクセスを受け最大150万件の顧客情報が漏えい","url":"https://cybersecurity-jp.com/news/121643","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-25T23:37:17.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
     {"title":"テイクアウトサイトの一時保管ファイルから情報流出か - ココス","url":"https://www.security-next.com/194597","source":"security-next","category":"incident","publishedAt":"2026-12-25T14:40:21.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
     {"title":"通販システムで個人情報が流出 - アニメイト","url":"https://www.security-next.com/194060","source":"security-next","category":"incident","publishedAt":"2026-12-25T13:21:25.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
     {"title":"顧客向けウェブから個人情報流出の可能性 - 名鉄観光サービス","url":"https://www.security-next.com/194269","source":"security-next","category":"incident","publishedAt":"2026-12-25T11:43:20.000Z","firstSeenAt":"2026-12-25T18:43:42.516Z"},
