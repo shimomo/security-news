@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:46:13.157Z",
+  "updatedAt": "2026-12-27T19:48:14.472Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,7 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"majicaのポイント不正付与についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/28/005831","source":"piyolog","category":"other","publishedAt":"2026-12-27T15:58:31.000Z","firstSeenAt":"2026-12-27T19:48:14.472Z"},
     {"title":"CTログとは？証明書の透明性の仕組みと攻撃者に悪用されるリスク","url":"https://cybersecurity-jp.com/column/121686","source":"cybersecurity-jp","category":"other","publishedAt":"2026-12-26T23:47:08.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
     {"title":"オリエンタルランドなど3社が委託先eventosの不正アクセスで個人情報漏えいの可能性","url":"https://cybersecurity-jp.com/news/121681","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:44:39.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
     {"title":"ログにカード情報が残る危険とは？漏えいの原因と点検・対策","url":"https://cybersecurity-jp.com/column/121684","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-26T23:41:05.000Z","firstSeenAt":"2026-12-27T05:46:13.157Z"},
