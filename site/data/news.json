@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:06:15.713Z",
+  "updatedAt": "2026-12-28T11:30:44.188Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,13 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"「広告を見ただけ」でiPhoneを乗っ取られる？　古いiOS狙う攻撃、なぜ急増　専門家に聞く","url":"https://www.itmedia.co.jp/news/article/2612/28/2000004469/","source":"itmedia","category":"other","publishedAt":"2026-12-28T10:04:15.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"「.NET」向けDBドライバ「MySqlConnector」に複数の脆弱性","url":"https://www.security-next.com/194793","source":"security-next","category":"vuln","publishedAt":"2026-12-28T09:32:39.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"コンタクトレンズ関連の複数システムで侵害 - メニコン","url":"https://www.security-next.com/194463","source":"security-next","category":"incident","publishedAt":"2026-12-28T08:27:01.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"「Vim」に脆弱性 - 細工ファイルを開くとコマンド実行されるおそれ","url":"https://www.security-next.com/194785","source":"security-next","category":"vuln","publishedAt":"2026-12-28T07:18:09.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"「ARTEX」による攻撃を受けた米Orlando Healthのシステム停止についてまとめてみた","url":"https://piyolog.hatenadiary.jp/entry/2026/12/28/145622","source":"piyolog","category":"other","publishedAt":"2026-12-28T05:56:22.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"先週注目された記事（2026年12月20日〜2026年12月26日）","url":"https://www.security-next.com/194782","source":"security-next","category":"other","publishedAt":"2026-12-28T02:45:38.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
+    {"title":"クレカ情報流出時の対応ガイド - 初動の証拠保全を重視","url":"https://www.security-next.com/194777","source":"security-next","category":"incident","publishedAt":"2026-12-28T02:41:22.000Z","firstSeenAt":"2026-12-28T11:30:44.188Z"},
     {"title":"テネシー大学農業研究所「最高情報セキュリティ猫（Chief Infurmation Security Kitty）」、CISOと連名で年末年始の詐欺への注意喚起","url":"https://scan.netsecurity.ne.jp/article/2026/12/28/57182.html","source":"scan-netsecurity","category":"vuln","publishedAt":"2026-12-27T23:15:03.000Z","firstSeenAt":"2026-12-28T01:06:15.713Z"},
     {"title":"GMOサイバーセキュリティ byイエラエ、株式上場承認","url":"https://scan.netsecurity.ne.jp/article/2026/12/28/57181.html","source":"scan-netsecurity","category":"other","publishedAt":"2026-12-27T23:10:02.000Z","firstSeenAt":"2026-12-28T01:06:15.713Z"},
     {"title":"「お名前.com デスクトップクラウド」12月24日付でサービス終了、不正アクセスの影響でデータ返却も不可","url":"https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html","source":"scan-netsecurity","category":"incident","publishedAt":"2026-12-27T23:05:17.000Z","firstSeenAt":"2026-12-28T01:06:15.713Z"},
