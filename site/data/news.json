@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:08:14.750Z",
+  "updatedAt": "2026-12-29T17:16:26.236Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,8 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"日本専門医機構、委託先攻撃で医師20万4,664人分の情報漏えいを確認","url":"https://cybersecurity-jp.com/news/121773","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T08:27:31.000Z","firstSeenAt":"2026-12-29T17:16:26.236Z"},
+    {"title":"福島市上下水道局の委託先が不正アクセス、水道使用者の情報最大12万9,055件漏えいか","url":"https://cybersecurity-jp.com/news/121774","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T08:26:18.000Z","firstSeenAt":"2026-12-29T17:16:26.236Z"},
     {"title":"米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日","url":"https://www.security-next.com/194822","source":"security-next","category":"vuln","publishedAt":"2026-12-29T06:22:01.000Z","firstSeenAt":"2026-12-29T07:08:14.750Z"},
     {"title":"Trellix HXの管理コンソールに脆弱性 CVSS10.0含む3件が修正前に悪用","url":"https://cybersecurity-jp.com/news/121682","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T01:05:45.000Z","firstSeenAt":"2026-12-29T07:08:14.750Z"},
     {"title":"マイナンバー漏洩で悪用はされる？便乗詐欺の手口と企業の対策","url":"https://cybersecurity-jp.com/column/121722","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T01:01:47.000Z","firstSeenAt":"2026-12-29T07:08:14.750Z"},
