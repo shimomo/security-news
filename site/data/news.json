@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:16:26.236Z",
+  "updatedAt": "2026-12-29T23:39:29.474Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,11 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法","url":"https://cybersecurity-jp.com/column/121781","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:20:10.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
+    {"title":"SonicWall SMA 1000に認証回避の脆弱性、CISAが悪用確認でKEV追加","url":"https://cybersecurity-jp.com/news/121780","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:14:17.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
+    {"title":"小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121796","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T23:12:11.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
+    {"title":"PaperCut NG/MFに連鎖攻撃、修正版26.0.8と25.0.15を公開し7件修正","url":"https://cybersecurity-jp.com/news/121797","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:11:51.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
+    {"title":"Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出","url":"https://www.itmedia.co.jp/news/article/2612/30/2000004477/","source":"itmedia","category":"incident","publishedAt":"2026-12-29T22:29:31.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
     {"title":"日本専門医機構、委託先攻撃で医師20万4,664人分の情報漏えいを確認","url":"https://cybersecurity-jp.com/news/121773","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T08:27:31.000Z","firstSeenAt":"2026-12-29T17:16:26.236Z"},
     {"title":"福島市上下水道局の委託先が不正アクセス、水道使用者の情報最大12万9,055件漏えいか","url":"https://cybersecurity-jp.com/news/121774","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T08:26:18.000Z","firstSeenAt":"2026-12-29T17:16:26.236Z"},
     {"title":"米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日","url":"https://www.security-next.com/194822","source":"security-next","category":"vuln","publishedAt":"2026-12-29T06:22:01.000Z","firstSeenAt":"2026-12-29T07:08:14.750Z"},
