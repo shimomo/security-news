@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:39:29.474Z",
+  "updatedAt": "2026-12-30T06:29:17.354Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,7 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査","url":"https://www.itmedia.co.jp/news/article/2612/30/2000004460/","source":"itmedia","category":"other","publishedAt":"2026-12-30T03:00:00.000Z","firstSeenAt":"2026-12-30T06:29:17.354Z"},
     {"title":"SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法","url":"https://cybersecurity-jp.com/column/121781","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:20:10.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
     {"title":"SonicWall SMA 1000に認証回避の脆弱性、CISAが悪用確認でKEV追加","url":"https://cybersecurity-jp.com/news/121780","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:14:17.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
     {"title":"小学館が小学館IDなどへの不正アクセスを公表、推計約228万人分の個人情報が漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121796","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-29T23:12:11.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
