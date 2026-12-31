@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:22:59.907Z",
+  "updatedAt": "2026-12-31T23:37:25.972Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,7 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局","url":"https://www.security-next.com/194844","source":"security-next","category":"vuln","publishedAt":"2026-12-31T14:22:36.000Z","firstSeenAt":"2026-12-31T23:37:25.972Z"},
     {"title":"ソフマップの委託先システムに不正アクセス 顧客情報11万798件が漏えい","url":"https://cybersecurity-jp.com/news/121807","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:31:41.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
     {"title":"三井住友海上など2損保、委託先TalentXへの不正アクセスで採用候補者情報が漏えい","url":"https://cybersecurity-jp.com/news/121808","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:30:46.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
     {"title":"シャープ公式通販COCORO STOREが不正アクセスを受け19万8,466人分の情報流出","url":"https://cybersecurity-jp.com/news/121809","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:27:20.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
