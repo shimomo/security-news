@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:00:21.867Z",
+  "updatedAt": "2026-12-31T06:22:59.907Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,10 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"ソフマップの委託先システムに不正アクセス 顧客情報11万798件が漏えい","url":"https://cybersecurity-jp.com/news/121807","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:31:41.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
+    {"title":"三井住友海上など2損保、委託先TalentXへの不正アクセスで採用候補者情報が漏えい","url":"https://cybersecurity-jp.com/news/121808","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:30:46.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
+    {"title":"シャープ公式通販COCORO STOREが不正アクセスを受け19万8,466人分の情報流出","url":"https://cybersecurity-jp.com/news/121809","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:27:20.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
+    {"title":"良品計画が会見し約109万件のカード番号全桁漏えいのおそれを説明","url":"https://cybersecurity-jp.com/news/121819","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:25:14.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
     {"title":"脆弱性悪用リストに4件追加、対応期限は元日 - 米当局","url":"https://www.security-next.com/194827","source":"security-next","category":"vuln","publishedAt":"2026-12-30T14:24:51.000Z","firstSeenAt":"2026-12-30T17:00:21.867Z"},
     {"title":"パスキー対応103サイトを検証→安全基準を全て満たしたサイトは「ゼロ」　原因はサイト側の実装　独大学が調査","url":"https://www.itmedia.co.jp/news/article/2612/30/2000004460/","source":"itmedia","category":"other","publishedAt":"2026-12-30T03:00:00.000Z","firstSeenAt":"2026-12-30T06:29:17.354Z"},
     {"title":"SonicWall SMA1000の脆弱性CVE-2026-152654とは？影響と対処法","url":"https://cybersecurity-jp.com/column/121781","source":"cybersecurity-jp","category":"vuln","publishedAt":"2026-12-29T23:20:10.000Z","firstSeenAt":"2026-12-29T23:39:29.474Z"},
