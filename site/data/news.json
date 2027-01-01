@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:56:01.233Z",
+  "updatedAt": "2027-01-01T17:26:34.193Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,12 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起","url":"https://www.security-next.com/194849","source":"security-next","category":"vuln","publishedAt":"2027-01-01T14:22:07.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
+    {"title":"iOS 27.0〜27.2.1を狙う攻撃キットd0wnp0urが稼働 更新を","url":"https://cybersecurity-jp.com/news/121847","source":"cybersecurity-jp","category":"other","publishedAt":"2027-01-01T14:05:31.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
+    {"title":"マツダの認証システムに不正アクセスを受け従業員らの情報最大1万831件漏えいか","url":"https://cybersecurity-jp.com/news/121834","source":"cybersecurity-jp","category":"incident","publishedAt":"2027-01-01T14:04:42.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
+    {"title":"鎌倉新書子会社のベル少額短期保険で不正アクセス、延べ約9万6千人分の情報漏えいのおそれ","url":"https://cybersecurity-jp.com/news/121835","source":"cybersecurity-jp","category":"incident","publishedAt":"2027-01-01T14:04:22.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
+    {"title":"Eストアーがショップサーブ含む全6サービスを停止、不正アクセスで情報流出の可能性","url":"https://cybersecurity-jp.com/news/121832","source":"cybersecurity-jp","category":"incident","publishedAt":"2027-01-01T14:04:09.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
+    {"title":"CISAがVMware vCenterの脆弱性などKEVに8件追加 実際の悪用を確認","url":"https://cybersecurity-jp.com/news/121833","source":"cybersecurity-jp","category":"vuln","publishedAt":"2027-01-01T14:04:02.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
     {"title":"サイバ通信2027年1月号","url":"https://cybersecurity-jp.com/whitepaper/121247","source":"cybersecurity-jp","category":"other","publishedAt":"2027-01-01T00:00:43.000Z","firstSeenAt":"2027-01-01T06:56:01.233Z"},
     {"title":"「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局","url":"https://www.security-next.com/194844","source":"security-next","category":"vuln","publishedAt":"2026-12-31T14:22:36.000Z","firstSeenAt":"2026-12-31T23:37:25.972Z"},
     {"title":"ソフマップの委託先システムに不正アクセス 顧客情報11万798件が漏えい","url":"https://cybersecurity-jp.com/news/121807","source":"cybersecurity-jp","category":"incident","publishedAt":"2026-12-31T01:31:41.000Z","firstSeenAt":"2026-12-31T06:22:59.907Z"},
