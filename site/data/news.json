@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:26:34.193Z",
+  "updatedAt": "2027-01-02T06:17:20.855Z",
   "sources": [
     {"id":"security-next","name":"Security NEXT","site":"https://www.security-next.com/","ok":true},
     {"id":"scan-netsecurity","name":"ScanNetSecurity","site":"https://scan.netsecurity.ne.jp/","ok":true},
@@ -10,6 +10,8 @@
     {"id":"ipa","name":"IPA","site":"https://www.ipa.go.jp/security/","ok":true}
   ],
   "items": [
+    {"title":"AIモデル窃取とは？Gemini流出に学ぶ手口と企業の対策","url":"https://cybersecurity-jp.com/column/121860","source":"cybersecurity-jp","category":"incident","publishedAt":"2027-01-02T00:11:34.000Z","firstSeenAt":"2027-01-02T06:17:20.855Z"},
+    {"title":"d0wnp0urとは？iPhoneのCookieを狙う攻撃キットと企業の対策","url":"https://cybersecurity-jp.com/column/121858","source":"cybersecurity-jp","category":"other","publishedAt":"2027-01-01T23:55:50.000Z","firstSeenAt":"2027-01-02T06:17:20.855Z"},
     {"title":"MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起","url":"https://www.security-next.com/194849","source":"security-next","category":"vuln","publishedAt":"2027-01-01T14:22:07.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
     {"title":"iOS 27.0〜27.2.1を狙う攻撃キットd0wnp0urが稼働 更新を","url":"https://cybersecurity-jp.com/news/121847","source":"cybersecurity-jp","category":"other","publishedAt":"2027-01-01T14:05:31.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
     {"title":"マツダの認証システムに不正アクセスを受け従業員らの情報最大1万831件漏えいか","url":"https://cybersecurity-jp.com/news/121834","source":"cybersecurity-jp","category":"incident","publishedAt":"2027-01-01T14:04:42.000Z","firstSeenAt":"2027-01-01T17:26:34.193Z"},
